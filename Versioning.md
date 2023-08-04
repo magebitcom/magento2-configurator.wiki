@@ -1,5 +1,19 @@
+`Works for CMS pages and blocks`
 
-Versioning system currently is working for CMS Pages and Blocks and looks like this
+If you are using `create` mode for your cms content, you might encounter issue where you are not able to update page.
+```
+pages:
+  enabled: 1
+  method: code
+  sources:
+    - app/etc/configurator/Pages/pages.yaml
+  env:
+    live:
+      mode: create
+```
+
+
+For this you can use versioning which is specified for each page individually 
 ```
 home:
   page:
